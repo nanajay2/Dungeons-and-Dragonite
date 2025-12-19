@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>D&D Cozy Tracker - Lilla Edition</title>
+    <!-- Fonts for the Cozy Retro aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              pixel: ['"Press Start 2P"', 'cursive'],
+              retro: ['VT323', 'monospace'],
+              sans: ['Quicksand', 'sans-serif'],
+            },
+            colors: {
+              cozy: {
+                cream: '#FFF8F0',
+                brown: '#5D4037',
+                lillaLight: '#F3E8FF',
+                lilla: '#E0BBE4',
+                lillaMid: '#D2B4DE',
+                lillaDark: '#9575CD',
+                mint: '#B2F2BB',
+                sky: '#A7D8DE',
+                peach: '#FFD8B1',
+                butter: '#FFF5BA',
+              }
+            },
+            borderRadius: {
+              'pixel-lg': '24px',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F3E8FF; /* Cambiato da #FFF8F0 a LillaLight */
+        color: #5D4037;
+        font-family: 'Quicksand', sans-serif;
+      }
+      .jrpg-box {
+        background: rgba(255, 255, 255, 0.95);
+        border: 4px double #E0BBE4;
+        border-radius: 1.5rem;
+        box-shadow: 0 10px 25px -5px rgba(224, 187, 228, 0.4);
+      }
+      .pixel-border {
+        border: 4px solid #D2B4DE;
+        box-shadow: 4px 4px 0px #E0BBE4;
+      }
+      /* Custom selection to match lilla theme */
+      ::selection {
+        background: #D2B4DE;
+        color: white;
+      }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+        100% { transform: translateY(0px); }
+      }
+      .animate-float { animation: float 3s ease-in-out infinite; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.32.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@2.39.0",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
